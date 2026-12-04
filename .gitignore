@@ -114,6 +114,4 @@ examples/biological/models/example_1.xml
 examples/biological/models/example1.xml
 examples/biological/models/reduced_gene_expression.xml
 examples/biological/models/reduced_gfp_expression.xml
-*.xml
 *.pptx
-*.png
